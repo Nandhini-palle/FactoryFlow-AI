@@ -1,0 +1,4 @@
+Line,Target_Units,Actual_Units,Defects,Downtime_Hours,Scheduled_Hours
+Line 1,1000,850,34,1.5,16
+Line 2,1200,900,81,2.5,16
+Line 3,800,720,22,1.0,16
